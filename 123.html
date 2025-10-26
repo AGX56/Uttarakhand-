@@ -1,0 +1,260 @@
+<!doctype html>
+<html>
+<head>
+  <title>Nature of Uttarakhand - Prince Chauhan</title>
+  <style>
+    :root{
+      --bg:#f7fafc;
+      --card:#ffffff;
+      --accent:#0f766e;
+      --muted:#64748b;
+      --shadow: 0 6px 18px rgba(15,23,42,0.08);
+      --radius:12px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      background:linear-gradient(180deg, #eef2f7 0%, var(--bg) 100%);
+      color:#0b1720;
+    }
+
+    .container{
+      max-width:920px;
+      margin:36px auto;
+      padding:28px;
+    }
+
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:20px;
+    }
+
+    .brand{
+      display:flex;
+      gap:14px;
+      align-items:center;
+    }
+
+    .logo{
+      width:56px;
+      height:56px;
+      background:linear-gradient(135deg,#10b981,#06b6d4);
+      border-radius:12px;
+      display:grid;
+      place-items:center;
+      color:white;
+      font-weight:700;
+      box-shadow:var(--shadow);
+      font-size:18px;
+    }
+
+    h1{
+      margin:0;
+      font-size:20px;
+      letter-spacing:0.2px;
+    }
+
+    p.lead{
+      margin:6px 0 0 0;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));
+      gap:16px;
+      margin-top:18px;
+    }
+
+    .card{
+      background:var(--card);
+      padding:14px;
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      border:1px solid rgba(10,20,30,0.03);
+    }
+
+    .place{
+      display:flex;
+      align-items:flex-start;
+      gap:12px;
+    }
+
+    .dot{
+      width:44px;
+      height:44px;
+      border-radius:10px;
+      background:linear-gradient(180deg, #fff, #f1f5f9);
+      display:grid;
+      place-items:center;
+      font-weight:700;
+      color:var(--accent);
+      font-size:14px;
+      box-shadow:0 3px 8px rgba(12,20,30,0.06);
+    }
+
+    .title{
+      margin:0;
+      font-size:15px;
+    }
+
+    .tag{
+      margin:4px 0 0 0;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    footer{
+      margin-top:22px;
+      color:var(--muted);
+      font-size:13px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:12px;
+    }
+
+    .note{
+      background:rgba(15,118,110,0.06);
+      color:var(--accent);
+      padding:8px 12px;
+      border-radius:10px;
+      font-size:13px;
+    }
+
+    @media (max-width:520px){
+      .brand{flex-direction:column; align-items:flex-start;}
+      .logo{width:48px;height:48px;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">PC</div>
+        <div>
+          <h1>Nature of Uttarakhand</h1>
+          <p class="lead">Point-to-point highlights for a brochure</p>
+        </div>
+      </div>
+      <div class="note">Prepared by: Prince Chauhan</div>
+    </header>
+
+    <main>
+      <div class="grid">
+        <div class="card">
+          <div class="place">
+            <div class="dot">M</div>
+            <div>
+              <div class="title">Mussoorie</div>
+              <div class="tag">“Queen of Hills” — green hills, waterfalls, cool climate and scenic viewpoints.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="place">
+            <div class="dot">N</div>
+            <div>
+              <div class="title">Nainital</div>
+              <div class="tag">Famous for a pear-shaped lake surrounded by mountains and boating attractions.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="place">
+            <div class="dot">R</div>
+            <div>
+              <div class="title">Ranikhet</div>
+              <div class="tag">Quiet hill station with pine forests, panoramic Himalayan views and calm walks.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="place">
+            <div class="dot">V</div>
+            <div>
+              <div class="title">Valley of Flowers</div>
+              <div class="tag">High-altitude meadows carpeted with wild alpine flowers and rich biodiversity.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="place">
+            <div class="dot">J</div>
+            <div>
+              <div class="title">Jim Corbett National Park</div>
+              <div class="tag">India’s oldest national park — tiger sightings, elephants, and diverse birdlife.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="place">
+            <div class="dot">A</div>
+            <div>
+              <div class="title">Auli</div>
+              <div class="tag">Skiing destination with snow slopes and sweeping Himalayan panoramas.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="place">
+            <div class="dot">C</div>
+            <div>
+              <div class="title">Chopta</div>
+              <div class="tag">Meadows and trekking trails — often called “Mini Switzerland of India.”</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="place">
+            <div class="dot">B</div>
+            <div>
+              <div class="title">Bhimtal</div>
+              <div class="tag">Large scenic lake, quieter alternative to Nainital with beautiful mountain views.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="place">
+            <div class="dot">Al</div>
+            <div>
+              <div class="title">Almora</div>
+              <div class="tag">Known for oak and pine forests, culture, and memorable sunrise and sunset points.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="place">
+            <div class="dot">H</div>
+            <div>
+              <div class="title">Harshil Valley</div>
+              <div class="tag">Riverside beauty and apple orchards — a peaceful spot near Gangotri.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div>Use these short points in brochure boxes or captions.</div>
+      <div style="font-size:13px;color:#94a3b8">Made with a clean layout • Prince Chauhan</div>
+    </footer>
+  </div>
+</body>
+</html>
